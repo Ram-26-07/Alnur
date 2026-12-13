@@ -1,0 +1,52 @@
+{
+  "hash": "f3a99623",
+  "configHash": "46a3fdeb",
+  "lockfileHash": "f46f7857",
+  "browserHash": "38790a36",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "149b2d42",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "ddf5d4ce",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "6be706b6",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "6b890f11",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "83bd1125",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "17fee8db",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-6QBUJXMY": {
+      "file": "chunk-6QBUJXMY.js"
+    },
+    "chunk-JDNLWDHN": {
+      "file": "chunk-JDNLWDHN.js"
+    }
+  }
+}
