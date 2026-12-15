@@ -116,7 +116,7 @@ export function ProductPage() {
         </button>
         {note && <p className="added">{note}</p>}
         <ul className="assurances">
-          <li>Free shipping over ₹150</li>
+          <li>Free shipping over ₹260</li>
           <li>30-day returns on unopened fragrances</li>
           <li>{product.shipping}</li>
         </ul>

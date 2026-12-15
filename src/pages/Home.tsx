@@ -72,7 +72,7 @@ export function Home() {
           </li>
           <li>
             <strong>Checkout</strong>
-            <p>Add it to your bag, or buy it now. Shipping is free once the order passes ₹150.</p>
+            <p>Add it to your bag, or buy it now. Shipping is free once the order passes ₹260.</p>
           </li>
         </ol>
       </section>

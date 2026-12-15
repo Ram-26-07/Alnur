@@ -233,7 +233,7 @@ export function money(amount: number) {
   }).format(amount);
 }
 
-export const FREE_SHIPPING_AT = 150;
+export const FREE_SHIPPING_AT = 260;
 export const SHIPPING_FEE = 12;
 
 export function shippingFor(subtotal: number) {

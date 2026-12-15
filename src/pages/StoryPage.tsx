@@ -22,7 +22,7 @@ export function StoryPage() {
           </p>
           <h2>How an order moves</h2>
           <p>
-            Choose a bottle or begin with the discovery set. Add it to your bag and check out with a delivery address. Orders over ₹150 ship free. Unopened fragrances can be returned within 30 days. Card details in this demo shop are not charged.
+            Choose a bottle or begin with the discovery set. Add it to your bag and check out with a delivery address. Orders over ₹260 ship free. Unopened fragrances can be returned within 30 days. Card details in this demo shop are not charged.
           </p>
           <Link to="/shop" className="btn">
             Shop fragrances
